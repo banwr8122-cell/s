@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="حاسبة الطاقة الشمسية - احسب احتياجاتك ودخلك من الطاقة الشمسية">
+    <meta name="keywords" content="حاسبة الطاقة الشمسية، الطاقة المتجددة، حساب التوفير">
+    <meta property="og:title" content="حاسبة الطاقة الشمسية | Smart Sun">
+    
+    <title>حاسبة الطاقة الشمسية | Smart Sun</title>
+    
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <span class="logo-text">Smart Sun</span>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">عن الشركة</a>
+                <a href="services.html" class="nav-link">الخدمات</a>
+                <a href="projects.html" class="nav-link">المشاريع</a>
+                <a href="calculator.html" class="nav-link active">حاسبة الطاقة</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="faq.html" class="nav-link">أسئلة شائعة</a>
+                <a href="contact.html" class="nav-link">التواصل</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="تبديل المظهر">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-title">حاسبة الطاقة الشمسية</h1>
+        <p class="page-breadcrumb"><a href="index.html">الرئيسية</a> / حاسبة الطاقة</p>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section">
+        <div class="section-header">
+            <h2 class="section-title">احسب احتياجاتك من الطاقة الشمسية</h2>
+            <p class="section-subtitle">أداة متقدمة لحساب العائد والتوفير</p>
+        </div>
+
+        <div class="calculator-container">
+            <div class="calculator-form">
+                <h3 class="form-title">بيانات الاستهلاك</h3>
+
+                <div class="form-group">
+                    <label for="monthlyBill" class="form-label">الفاتورة الكهربائية الشهرية (جنيه)</label>
+                    <input type="number" id="monthlyBill" class="form-input" placeholder="مثال: 2000" min="0" max="100000">
+                    <span class="form-hint">أدخل متوسط فاتورتك الشهرية</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="electricityRate" class="form-label">سعر الكهرباء لكل كيلو وات ساعة (جنيه)</label>
+                    <input type="number" id="electricityRate" class="form-input" placeholder="مثال: 1.5" min="0" max="10" step="0.01" value="1.5">
+                    <span class="form-hint">السعر الحالي للكهرباء في مصر تقريباً 1.5 جنيه</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="roofArea" class="form-label">مساحة السطح المتاحة (متر مربع)</label>
+                    <input type="number" id="roofArea" class="form-input" placeholder="مثال: 50" min="0" max="1000">
+                    <span class="form-hint">المساحة المتاحة للألواح الشمسية</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="sunHours" class="form-label">ساعات الشمس المتوسطة يومياً</label>
+                    <input type="number" id="sunHours" class="form-input" placeholder="مثال: 6" min="0" max="12" step="0.5" value="6">
+                    <span class="form-hint">في مصر، المتوسط حوالي 6 ساعات يومياً</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="panelEfficiency" class="form-label">كفاءة الألواح (%)</label>
+                    <input type="number" id="panelEfficiency" class="form-input" placeholder="مثال: 20" min="0" max="25" step="0.5" value="20">
+                    <span class="form-hint">الكفاءة الحالية للألواح الحديثة 18-22%</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectType" class="form-label">نوع المشروع</label>
+                    <select id="projectType" class="form-input">
+                        <option value="residential">سكني</option>
+                        <option value="commercial">تجاري</option>
+                        <option value="agricultural">زراعي</option>
+                        <option value="industrial">صناعي</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-primary btn-large" onclick="calculateSolarSystem()">احسب الآن</button>
+            </div>
+
+            <div class="calculator-results" id="resultsContainer" style="display: none;">
+                <h3 class="results-title">نتائج الحساب</h3>
+
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-label">الاستهلاك الشهري</div>
+                        <div class="result-value"><span id="monthlyConsumption">0</span> كيلو وات ساعة</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">حجم النظام المطلوب</div>
+                        <div class="result-value"><span id="requiredSystemSize">0</span> كيلو وات</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">عدد الألواح المطلوبة</div>
+                        <div class="result-value"><span id="panelsRequired">0</span> لوح</div>
+                    </div>
+
+                    <div class="result-item">
+                        <div class="result-label">سعة البطارية المقترحة</div>
+                        <div class="result-value"><span id="batteryCapacity">0</span> كيلو وات ساعة</div>
+                    </div>
+                </div>
+
+                <div class="results-divider"></div>
+
+                <div class="financial-results">
+                    <h4 class="financial-title">التحليل المالي</h4>
+
+                    <div class="financial-item">
+                        <span class="financial-label">التوفير الشهري:</span>
+                        <span class="financial-value" id="monthlySavings">0</span> جنيه
+                    </div>
+
+                    <div class="financial-item">
+                        <span class="financial-label">التوفير السنوي:</span>
+                        <span class="financial-value" id="annualSavings">0</span> جنيه
+                    </div>
+
+                    <div class="financial-item">
+                        <span class="financial-label">التكلفة التقريبية للنظام:</span>
+                        <span class="financial-value" id="estimatedCost">0</span> جنيه
+                    </div>
+
+                    <div class="financial-item highlight">
+                        <span class="financial-label">فترة استرجاع الاستثمار:</span>
+                        <span class="financial-value" id="paybackPeriod">0</span> سنة
+                    </div>
+
+                    <div class="financial-item highlight">
+                        <span class="financial-label">العائد على الاستثمار (20 سنة):</span>
+                        <span class="financial-value" id="roi">0</span> جنيه
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <a href="contact.html" class="btn btn-primary">اتصل بنا الآن</a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="btn btn-secondary">تواصل عبر واتساب</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Info Section -->
+    <section class="calculator-info">
+        <div class="section-header">
+            <h2 class="section-title">كيف تعمل الحاسبة؟</h2>
+            <p class="section-subtitle">شرح الحسابات والمعادلات</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card" data-aos="fade-up">
+                <div class="info-icon">📊</div>
+                <h3 class="info-title">حساب الاستهلاك</h3>
+                <p class="info-text">
+                    يتم حساب الاستهلاك الكهربائي الشهري بقسمة الفاتورة على سعر الكيلو وات ساعة
+                </p>
+            </div>
+
+            <div class="info-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="info-icon">☀️</div>
+                <h3 class="info-title">حجم النظام</h3>
+                <p class="info-text">
+                    يعتمد على الاستهلاك الشهري وعدد ساعات الشمس والكفاءة المتوقعة
+                </p>
+            </div>
+
+            <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="info-icon">💰</div>
+                <h3 class="info-title">التكاليف</h3>
+                <p class="info-text">
+                    تقدير التكاليف يشمل الألواح والبطاريات والعاكس وتكاليف التركيب
+                </p>
+            </div>
+
+            <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="info-icon">📈</div>
+                <h3 class="info-title">العائد المالي</h3>
+                <p class="info-text">
+                    حساب دقيق للعائد على الاستثمار وفترة استرجاع رأس المال
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section class="pricing-section">
+        <div class="section-header">
+            <h2 class="section-title">أسعار الأنظمة الشمسية</h2>
+            <p class="section-subtitle">تقديرات سعرية تقريبية</p>
+        </div>
+
+        <div class="pricing-table-container">
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th>حجم النظام</th>
+                        <th>عدد الألواح</th>
+                        <th>السعة (كيلو وات)</th>
+                        <th>السعر التقريبي (بدون بطاريات)</th>
+                        <th>مع البطاريات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>صغير</td>
+                        <td>5-10</td>
+                        <td>2-4</td>
+                        <td>35,000 - 50,000</td>
+                        <td>65,000 - 90,000</td>
+                    </tr>
+                    <tr>
+                        <td>متوسط</td>
+                        <td>10-20</td>
+                        <td>4-10</td>
+                        <td>70,000 - 140,000</td>
+                        <td>140,000 - 280,000</td>
+                    </tr>
+                    <tr>
+                        <td>كبير</td>
+                        <td>20-40</td>
+                        <td>10-20</td>
+                        <td>140,000 - 280,000</td>
+                        <td>320,000 - 600,000</td>
+                    </tr>
+                    <tr>
+                        <td>ضخم</td>
+                        <td>40+</td>
+                        <td>20+</td>
+                        <td>280,000+</td>
+                        <td>600,000+</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-calculator">
+        <div class="section-header">
+            <h2 class="section-title">أسئلة متكررة</h2>
+            <p class="section-subtitle">استفسارات حول الحاسبة والطاقة الشمسية</p>
+        </div>
+
+        <div class="faq-grid">
+            <div class="faq-item" data-aos="fade-up">
+                <h3 class="faq-question">هل الأسعار في الحاسبة دقيقة تماماً؟</h3>
+                <p class="faq-answer">الأسعار تقريبية وقد تختلف حسب الموقع والعوامل الأخرى. نوصيك بطلب عرض سعر مفصل من فريقنا.</p>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="faq-question">كم سنة تدوم الألواح الشمسية؟</h3>
+                <p class="faq-answer">الألواح الحديثة تدوم 25-30 سنة مع ضمان كامل. نقدم ضمان 25 سنة على جميع الألواح.</p>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="faq-question">هل يمكن إضافة بطاريات لاحقاً؟</h3>
+                <p class="faq-answer">نعم، يمكن إضافة بطاريات لاحقاً. التصميم يسمح بالتوسع والتطوير.</p>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="faq-question">ماذا لو كانت السماء غائمة؟</h3>
+                <p class="faq-answer">النظام يعمل حتى في الأيام الغائمة لكن بكفاءة أقل. هذا مأخوذ في الحسابات.</p>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <h3 class="faq-question">هل أحتاج لصيانة منتظمة؟</h3>
+                <p class="faq-answer">صيانة بسيطة تتضمن تنظيف الألواح وفحص دوري. نوفر خطط صيانة منخفضة التكلفة.</p>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <h3 class="faq-question">ما مدة التركيب؟</h3>
+                <p class="faq-answer">معظم الأنظمة تُركب في 2-5 أيام حسب الحجم والعوامل الأخرى.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">نتائجك جاهزة؟</h2>
+            <p class="cta-subtitle">تحدث مع فريقنا وابدأ رحلتك نحو الطاقة النظيفة</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary btn-lg">اطلب استشارة</a>
+                <a href="tel:+201125004696" class="btn btn-secondary btn-lg">اتصل بنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Smart Sun</h3>
+                <p class="footer-description">حلول الطاقة الشمسية الذكية لمستقبل مستدام. بقيادة المهندس خالد أشرف.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1L9TAXsd9k/" target="_blank" class="social-link" title="Facebook">f</a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="social-link" title="WhatsApp">W</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="projects.html">المشاريع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">أكثر</h4>
+                <ul class="footer-links">
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="faq.html">أسئلة شائعة</a></li>
+                    <li><a href="contact.html">التواصل</a></li>
+                    <li><a href="careers.html">الوظائف</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">تواصل معنا</h4>
+                <p class="footer-contact">
+                    <strong>الهاتف:</strong> <a href="tel:+201125004696">01125004696</a>
+                </p>
+                <p class="footer-contact">
+                    <strong>الموقع:</strong> قرية بني شعلان، مركز منفلوط، محافظة أسيوط، مصر
+                </p>
+                <p class="footer-contact">
+                    <strong>المالك:</strong> Eng. Khaled Ashraf
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Sun For Solar Energy. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/darkmode.js"></script>
+</body>
+</html>

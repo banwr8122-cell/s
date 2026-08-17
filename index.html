@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Sun للطاقة الشمسية - حلول الطاقة الشمسية الذكية للمنازل والمزارع والمصانع. بقيادة المهندس خالد أشرف.">
+    <meta name="keywords" content="الطاقة الشمسية، الألواح الشمسية، الطاقة المتجددة، حلول الطاقة، مصر">
+    <meta name="author" content="Smart Sun Solar Energy">
+    <meta property="og:title" content="Smart Sun - حلول الطاقة الشمسية الذكية">
+    <meta property="og:description" content="شركة متخصصة في حلول الطاقة الشمسية والمحركات الكهربائية">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://smartsun-solar.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#1a2332">
+    
+    <title>Smart Sun - حلول الطاقة الشمسية الذكية | سمارت صن</title>
+    
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Smart Sun For Solar Energy",
+        "description": "حلول الطاقة الشمسية الذكية",
+        "url": "https://smartsun-solar.com",
+        "logo": "images/logo.png",
+        "sameAs": [
+            "https://www.facebook.com/share/1L9TAXsd9k/"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "telephone": "+20-112-500-4696"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Beni Shaeran Village",
+            "addressLocality": "Manfalut, Assiut",
+            "addressCountry": "EG"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="solar-spinner">
+                <div class="solar-ring"></div>
+                <div class="solar-ring"></div>
+                <div class="solar-ring"></div>
+            </div>
+            <p class="loading-text">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="customCursor" class="custom-cursor"></div>
+    <div id="customCursorTrail" class="custom-cursor-trail"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <span class="logo-text">Smart Sun</span>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">الرئيسية</a>
+                <a href="about.html" class="nav-link">عن الشركة</a>
+                <a href="services.html" class="nav-link">الخدمات</a>
+                <a href="projects.html" class="nav-link">المشاريع</a>
+                <a href="calculator.html" class="nav-link">حاسبة الطاقة</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="faq.html" class="nav-link">أسئلة شائعة</a>
+                <a href="contact.html" class="nav-link">التواصل</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="تبديل المظهر">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="particlesContainer"></div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title" id="heroTitle">
+                    حلول الطاقة الشمسية الذكية لمستقبل أكثر توفيرًا
+                </h1>
+                <p class="hero-subtitle" id="heroSubtitle">
+                    شركة سمارت صن للطاقة الشمسية بقيادة المهندس خالد أشرف، نقدم أحدث حلول الطاقة الشمسية للمزارع ومحطات الري والأنظمة الزراعية في صعيد مصر.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="150">0</span>
+                        <span class="stat-label">مشروع منجز</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="8500">0</span>
+                        <span class="stat-label">عميل راضٍ</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50000">0</span>
+                        <span class="stat-label">ميجاوات مُثبتة</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99">0</span>
+                        <span class="stat-label">نسبة الرضا %</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="tel:+201125004696" class="btn btn-primary btn-glow">
+                        <span class="btn-text">اتصل الآن</span>
+                        <span class="btn-icon">📞</span>
+                    </a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="btn btn-secondary">
+                        <span class="btn-text">تواصل عبر واتساب</span>
+                        <span class="btn-icon">💬</span>
+                    </a>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span class="scroll-text">اسحب للأسفل</span>
+                    <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-gradient"></div>
+        <div class="hero-glow"></div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="services-preview">
+        <div class="section-header">
+            <h2 class="section-title">خدماتنا المميزة</h2>
+            <p class="section-subtitle">نوفر حلولاً شاملة للطاقة الشمسية والكهربائية</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up">
+                <div class="service-icon">☀️</div>
+                <h3 class="service-title">الألواح الشمسية</h3>
+                <p class="service-desc">تركيب الألواح الشمسية عالية الكفاءة مع ضمان 25 سنة</p>
+                <a href="services.html#solar-panels" class="service-link">اعرف المزيد →</a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">🔋</div>
+                <h3 class="service-title">بطاريات التخزين</h3>
+                <p class="service-desc">أنظمة تخزين طاقة حديثة وموثوقة</p>
+                <a href="services.html#batteries" class="service-link">اعرف المزيد →</a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">⚡</div>
+                <h3 class="service-title">المحركات الكهربائية</h3>
+                <p class="service-desc">محركات كهربائية فعّالة وآمنة</p>
+                <a href="services.html#motors" class="service-link">اعرف المزيد →</a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">💧</div>
+                <h3 class="service-title">مضخات المياه الشمسية</h3>
+                <p class="service-desc">حلول ري زراعية مستدامة وموفرة</p>
+                <a href="services.html#pumps" class="service-link">اعرف المزيد →</a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon">🛠️</div>
+                <h3 class="service-title">الصيانة والدعم</h3>
+                <p class="service-desc">خدمات صيانة وتطوير مستمرة 24/7</p>
+                <a href="services.html#maintenance" class="service-link">اعرف المزيد →</a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-icon">📊</div>
+                <h3 class="service-title">الاستشارات الفنية</h3>
+                <p class="service-desc">تحليل احتياجاتك وتصميم حل مخصص</p>
+                <a href="services.html#consultation" class="service-link">اعرف المزيد →</a>
+            </div>
+        </div>
+
+        <a href="services.html" class="btn btn-primary" style="margin-top: 50px;">
+            عرض جميع الخدمات
+        </a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="section-header">
+            <h2 class="section-title">لماذا تختار Smart Sun؟</h2>
+            <p class="section-subtitle">مميزات تجعلنا الخيار الأول</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-item" data-aos="zoom-in">
+                <div class="feature-number">01</div>
+                <h3 class="feature-title">خبرة مخصصة للزراعة</h3>
+                <p class="feature-text">تأسست Smart Sun في 2023، متخصصة في محطات الطاقة الشمسية الزراعية وحلول الري الذكي</p>
+            </div>
+
+            <div class="feature-item" data-aos="zoom-in" data-aos-delay="100">
+                <div class="feature-number">02</div>
+                <h3 class="feature-title">فريق متخصص</h3>
+                <p class="feature-text">مهندسون وفنيون متدربون على أعلى المعايير العالمية</p>
+            </div>
+
+            <div class="feature-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="feature-number">03</div>
+                <h3 class="feature-title">تقنية حديثة</h3>
+                <p class="feature-text">استخدام أحدث التقنيات والمعدات العالمية</p>
+            </div>
+
+            <div class="feature-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="feature-number">04</div>
+                <h3 class="feature-title">أسعار تنافسية</h3>
+                <p class="feature-text">أفضل الأسعار مع الحفاظ على جودة عالية</p>
+            </div>
+
+            <div class="feature-item" data-aos="zoom-in" data-aos-delay="400">
+                <div class="feature-number">05</div>
+                <h3 class="feature-title">ضمان شامل</h3>
+                <p class="feature-text">ضمان على جميع المنتجات والتركيب والصيانة</p>
+            </div>
+
+            <div class="feature-item" data-aos="zoom-in" data-aos-delay="500">
+                <div class="feature-number">06</div>
+                <h3 class="feature-title">دعم العملاء</h3>
+                <p class="feature-text">فريق دعم متواجد 24/7 لحل أي استفسارات</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section class="projects-showcase">
+        <div class="section-header">
+            <h2 class="section-title">مشاريعنا الناجحة</h2>
+            <p class="section-subtitle">أمثلة من أعمالنا المتميزة</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-image">
+                    <div class="project-placeholder">🏡</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع سكني - 5 كيلو وات</h3>
+                    <p class="project-type">منزل سكني</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-image">
+                    <div class="project-placeholder">🌾</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع زراعي - 20 كيلو وات</h3>
+                    <p class="project-type">مزرعة</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-image">
+                    <div class="project-placeholder">🏭</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع صناعي - 50 كيلو وات</h3>
+                    <p class="project-type">مصنع</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="project-image">
+                    <div class="project-placeholder">🏪</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع تجاري - 10 كيلو وات</h3>
+                    <p class="project-type">متجر تجاري</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="project-image">
+                    <div class="project-placeholder">🏢</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع مكتبي - 15 كيلو وات</h3>
+                    <p class="project-type">مبنى إداري</p>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="project-image">
+                    <div class="project-placeholder">💧</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">مشروع مضخات - 8 كيلو وات</h3>
+                    <p class="project-type">نظام مضخات</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="projects.html" class="btn btn-primary" style="margin-top: 50px;">
+            عرض جميع المشاريع
+        </a>
+    </section>
+
+    <!-- Solar Calculator Preview -->
+    <section class="calculator-preview">
+        <div class="section-header">
+            <h2 class="section-title">حاسبة الطاقة الشمسية</h2>
+            <p class="section-subtitle">احسب احتياجاتك من الطاقة الشمسية</p>
+        </div>
+
+        <div class="calculator-card">
+            <div class="calculator-content">
+                <div class="calculator-input-group">
+                    <label for="monthlyBill" class="calculator-label">الفاتورة الكهربائية الشهرية (بالجنيه)</label>
+                    <input type="number" id="monthlyBill" class="calculator-input" placeholder="مثال: 1000" min="0">
+                </div>
+
+                <button class="btn btn-primary" onclick="window.location.href='calculator.html'">
+                    استخدم الحاسبة المتقدمة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2 class="section-title">آراء عملائنا</h2>
+            <p class="section-subtitle">شهادات حقيقية من عملاء راضين</p>
+        </div>
+
+        <div class="testimonials-slider" id="testimonialsSlider">
+            <div class="testimonial-slide active">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"كانت تجربة رائعة مع فريق Smart Sun. تم تركيب النظام بشكل احترافي وكفاءة عالية. توفير الكهرباء تجاوز توقعاتي."</div>
+                    <div class="testimonial-author">
+                        <div class="author-name">أحمد محمود</div>
+                        <div class="author-role">مالك منزل</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"كمزارع، استفدت كثيراً من مضخات المياه الشمسية. انخفضت تكاليف الكهرباء بشكل كبير وزادت إنتاجيتي."</div>
+                    <div class="testimonial-author">
+                        <div class="author-name">محمد العربي</div>
+                        <div class="author-role">صاحب مزرعة</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"تعاملت مع الشركة لمصنعي وكانوا محترفين جداً. الاستشارات الفنية مجانية والدعم الفني متميز."</div>
+                    <div class="testimonial-author">
+                        <div class="author-name">فاطمة السعدي</div>
+                        <div class="author-role">مالكة مصنع</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"نظام متكامل وموثوق. الفريق متعاون جداً والصيانة ممتازة. أنصح الجميع بالتعامل معهم."</div>
+                    <div class="testimonial-author">
+                        <div class="author-name">علي حسن</div>
+                        <div class="author-role">صاحب محل تجاري</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <button class="slider-button prev" id="prevSlide">❮</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-button next" id="nextSlide">❯</button>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">هل أنت مستعد لتوفير الكهرباء؟</h2>
+            <p class="cta-subtitle">احصل على استشارة مجانية من خبرائنا اليوم</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/201125004696" target="_blank" class="btn btn-primary btn-lg">
+                    تواصل عبر واتساب
+                </a>
+                <a href="contact.html" class="btn btn-secondary btn-lg">
+                    اتصل بنا
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Smart Sun</h3>
+                <p class="footer-description">حلول الطاقة الشمسية الذكية لمستقبل مستدام. بقيادة المهندس خالد أشرف.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1L9TAXsd9k/" target="_blank" class="social-link" title="Facebook">
+                        f
+                    </a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="social-link" title="WhatsApp">
+                        W
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="projects.html">المشاريع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">أكثر</h4>
+                <ul class="footer-links">
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="faq.html">أسئلة شائعة</a></li>
+                    <li><a href="contact.html">التواصل</a></li>
+                    <li><a href="careers.html">الوظائف</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">تواصل معنا</h4>
+                <p class="footer-contact">
+                    <strong>الهاتف:</strong> <a href="tel:+201125004696">01125004696</a>
+                </p>
+                <p class="footer-contact">
+                    <strong>الموقع:</strong> قرية بني شعلان، مركز منفلوط، محافظة أسيوط، مصر
+                </p>
+                <p class="footer-contact">
+                    <strong>المالك:</strong> Eng. Khaled Ashraf
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Sun For Solar Energy. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/darkmode.js"></script>
+</body>
+</html>

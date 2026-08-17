@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="خدمات Smart Sun الشاملة - ألواح شمسية، بطاريات، محركات كهربائية، مضخات مياه">
+    <meta name="keywords" content="خدمات الطاقة الشمسية، ألواح شمسية، بطاريات، محركات كهربائية">
+    <meta property="og:title" content="خدمات Smart Sun">
+    
+    <title>الخدمات | Smart Sun - حلول الطاقة الشمسية</title>
+    
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <span class="logo-text">Smart Sun</span>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">عن الشركة</a>
+                <a href="services.html" class="nav-link active">الخدمات</a>
+                <a href="projects.html" class="nav-link">المشاريع</a>
+                <a href="calculator.html" class="nav-link">حاسبة الطاقة</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="faq.html" class="nav-link">أسئلة شائعة</a>
+                <a href="contact.html" class="nav-link">التواصل</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="تبديل المظهر">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-title">خدماتنا</h1>
+        <p class="page-breadcrumb"><a href="index.html">الرئيسية</a> / الخدمات</p>
+    </section>
+
+    <!-- Main Services -->
+    <section class="main-services">
+        <div class="section-header">
+            <h2 class="section-title">خدمات متكاملة</h2>
+            <p class="section-subtitle">حلول شاملة لجميع احتياجات الطاقة الشمسية</p>
+        </div>
+
+        <div class="services-detailed-grid">
+            <!-- Service 1: Solar Panels -->
+            <div class="service-detail-card" id="solar-panels" data-aos="fade-up">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">☀️</div>
+                    <h3 class="service-detail-title">الألواح الشمسية</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">تركيب ألواح شمسية عالية الكفاءة بأحدث التقنيات العالمية</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ ألواح أحادية البلورة عالية الكفاءة (20-22%)</li>
+                            <li>✓ ضمان 25 سنة على الألواح</li>
+                            <li>✓ مقاومة تأثير الظروف الجوية القاسية</li>
+                            <li>✓ أداء ممتاز في الظروف المصرية</li>
+                            <li>✓ تصميم متخصص لمشروعات الطاقة الشمسية الزراعية</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>يشمل الحزمة:</h4>
+                        <ul>
+                            <li>• استشارة فنية مجانية</li>
+                            <li>• تصميم مخصص حسب احتياجاتك</li>
+                            <li>• تركيب احترافي</li>
+                            <li>• اختبار النظام وتقرير الفحص النهائي</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>السعر يعتمد على حجم النظام والموقع والعوامل الأخرى</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">احصل على عرض سعر</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2: Batteries -->
+            <div class="service-detail-card" id="batteries" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">🔋</div>
+                    <h3 class="service-detail-title">بطاريات التخزين</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">أنظمة تخزين طاقة حديثة وموثوقة للطاقة الشمسية</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ بطاريات ليثيوم أيون (Lithium-ion) عالية الأداء</li>
+                            <li>✓ سعة تخزين كبيرة (من 5 إلى 100 كيلو وات)</li>
+                            <li>✓ دورات شحن عميقة متعددة (≥4000 دورة)</li>
+                            <li>✓ نظام إدارة ذكي للبطارية (BMS)</li>
+                            <li>✓ آمنة وموثوقة</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>خيارات البطاريات:</h4>
+                        <ul>
+                            <li>• بطاريات ليثيوم (عمر طويل، أداء عالي)</li>
+                            <li>• بطاريات جيل (اقتصادية وموثوقة)</li>
+                            <li>• بطاريات PWM و MPPT</li>
+                            <li>• أنظمة هجينة متطورة</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>تتراوح الأسعار من 15,000 إلى 200,000 جنيه حسب السعة</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">استشارة مجانية</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3: Motors -->
+            <div class="service-detail-card" id="motors" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">⚡</div>
+                    <h3 class="service-detail-title">المحركات الكهربائية</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">محركات كهربائية فعّالة وآمنة لتطبيقات متعددة</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ محركات ثلاثية الطور وأحادية الطور</li>
+                            <li>✓ كفاءة عالية (85-95%)</li>
+                            <li>✓ توزيع الطاقة المتوازنة</li>
+                            <li>✓ حماية من الأحمال الزائدة</li>
+                            <li>✓ توافق مع الأنظمة الشمسية</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>التطبيقات:</h4>
+                        <ul>
+                            <li>• مضخات مياه</li>
+                            <li>• معدات صناعية</li>
+                            <li>• مراوح تهوية</li>
+                            <li>• مكابس ضاغطة</li>
+                            <li>• تطبيقات زراعية</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>الأسعار تنافسية وتعتمد على مواصفات المحرك</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">اطلب عرض</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4: Pumps -->
+            <div class="service-detail-card" id="pumps" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">💧</div>
+                    <h3 class="service-detail-title">مضخات المياه الشمسية</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">حلول ري زراعية مستدامة وموفرة للطاقة</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ مضخات غاطسة وسطحية</li>
+                            <li>✓ كفاءة طاقة عالية</li>
+                            <li>✓ بدء تلقائي عند شروق الشمس</li>
+                            <li>✓ تحكم ذكي بالتدفق</li>
+                            <li>✓ ضمان 5 سنوات</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>أنواع المضخات:</h4>
+                        <ul>
+                            <li>• مضخات غاطسة (من 0.5 إلى 10 حصان)</li>
+                            <li>• مضخات سطحية (من 1 إلى 15 حصان)</li>
+                            <li>• مضخات عالية الضغط (للآبار العميقة)</li>
+                            <li>• خزانات تخزين مياه</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>توفر كبيرة على فاتورة الكهرباء الزراعية (60-80%)</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">احسب الربح</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5: Maintenance -->
+            <div class="service-detail-card" id="maintenance" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">🛠️</div>
+                    <h3 class="service-detail-title">الصيانة والدعم</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">خدمات صيانة وتطوير مستمرة 24/7</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ فريق صيانة متاح 24/7</li>
+                            <li>✓ فحوصات دورية منتظمة</li>
+                            <li>✓ مراقبة النظام عن بعد</li>
+                            <li>✓ إصلاحات سريعة وآمنة</li>
+                            <li>✓ قطع غيار أصلية مضمونة</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>خطط الصيانة:</h4>
+                        <ul>
+                            <li>• صيانة أساسية (سنويتان)</li>
+                            <li>• صيانة شاملة (4 مرات سنوياً)</li>
+                            <li>• صيانة فورية (بدون انتظار)</li>
+                            <li>• استبدال القطع التالفة</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>باقات صيانة مرنة تناسب جميع الميزانيات</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">عقد صيانة</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 6: Consultation -->
+            <div class="service-detail-card" id="consultation" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">📊</div>
+                    <h3 class="service-detail-title">الاستشارات الفنية</h3>
+                </div>
+                <div class="service-detail-content">
+                    <p class="service-intro">تحليل احتياجاتك وتصميم حل مخصص</p>
+                    
+                    <div class="service-features">
+                        <h4>المميزات:</h4>
+                        <ul>
+                            <li>✓ استشارات مجانية على الموقع</li>
+                            <li>✓ دراسة جدوى كاملة</li>
+                            <li>✓ تحليل استهلاك الطاقة</li>
+                            <li>✓ حساب التوفير والعائد</li>
+                            <li>✓ تصميم مخصص 100%</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-includes">
+                        <h4>تتضمن الاستشارة:</h4>
+                        <ul>
+                            <li>• زيارة الموقع وتقييمه</li>
+                            <li>• دراسة الأحمال الكهربائية</li>
+                            <li>• حساب عائد الاستثمار (ROI)</li>
+                            <li>• فترة الاسترجاع</li>
+                            <li>• خيارات تمويل متاحة</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-price">
+                        <p>استشارات مجانية بدون التزام</p>
+                        <a href="contact.html" class="btn btn-primary btn-sm">احجز استشارة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="section-header">
+            <h2 class="section-title">عملية العمل معنا</h2>
+            <p class="section-subtitle">خطوات بسيطة وواضحة</p>
+        </div>
+
+        <div class="process-timeline">
+            <div class="process-step" data-aos="fade-up">
+                <div class="process-number">1</div>
+                <h3 class="process-title">الاستشارة المجانية</h3>
+                <p class="process-desc">اتصل بنا أو احجز موعد لزيارة الموقع مجاناً</p>
+            </div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-number">2</div>
+                <h3 class="process-title">التصميم والتقدير</h3>
+                <p class="process-desc">نقدم لك تصميماً مخصصاً وعرض سعر دقيق</p>
+            </div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                <div class="process-number">3</div>
+                <h3 class="process-title">التوقيع والبدء</h3>
+                <p class="process-desc">توافق على العرض وجدول التركيب</p>
+            </div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                <div class="process-number">4</div>
+                <h3 class="process-title">التركيب الاحترافي</h3>
+                <p class="process-desc">فريقنا يقوم بالتركيب بعناية واحترافية</p>
+            </div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+                <div class="process-number">5</div>
+                <h3 class="process-title">الاختبار والتشغيل</h3>
+                <p class="process-desc">اختبار النظام والتأكد من عمله المثالي</p>
+            </div>
+
+            <div class="process-step" data-aos="fade-up" data-aos-delay="500">
+                <div class="process-number">6</div>
+                <h3 class="process-title">الدعم المستمر</h3>
+                <p class="process-desc">صيانة دورية ودعم فني 24/7</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warranty Section -->
+    <section class="warranty-section">
+        <div class="section-header">
+            <h2 class="section-title">ضماناتنا الشاملة</h2>
+            <p class="section-subtitle">حماية كاملة لاستثمارك</p>
+        </div>
+
+        <div class="warranty-grid">
+            <div class="warranty-item" data-aos="flip-left">
+                <div class="warranty-icon">25</div>
+                <h3 class="warranty-title">الألواح الشمسية</h3>
+                <p class="warranty-text">ضمان 25 سنة على الألواح ضد العيوب</p>
+            </div>
+
+            <div class="warranty-item" data-aos="flip-left" data-aos-delay="100">
+                <div class="warranty-icon">10</div>
+                <h3 class="warranty-title">العاكسات والأنظمة</h3>
+                <p class="warranty-text">ضمان 10 سنوات على جميع المعدات</p>
+            </div>
+
+            <div class="warranty-item" data-aos="flip-left" data-aos-delay="200">
+                <div class="warranty-icon">5</div>
+                <h3 class="warranty-title">البطاريات</h3>
+                <p class="warranty-text">ضمان 5 سنوات على بطاريات التخزين</p>
+            </div>
+
+            <div class="warranty-item" data-aos="flip-left" data-aos-delay="300">
+                <div class="warranty-icon">2</div>
+                <h3 class="warranty-title">التركيب والعمل</h3>
+                <p class="warranty-text">ضمان سنتان على عمل التركيب</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">جاهز لبدء رحلتك نحو الطاقة النظيفة؟</h2>
+            <p class="cta-subtitle">احصل على استشارة مجانية من خبرائنا اليوم</p>
+            <div class="cta-buttons">
+                <a href="tel:+201125004696" class="btn btn-primary btn-lg">اتصل الآن</a>
+                <a href="contact.html" class="btn btn-secondary btn-lg">اطلب معلومات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Smart Sun</h3>
+                <p class="footer-description">حلول الطاقة الشمسية الذكية لمستقبل مستدام. بقيادة المهندس خالد أشرف.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1L9TAXsd9k/" target="_blank" class="social-link" title="Facebook">f</a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="social-link" title="WhatsApp">W</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="projects.html">المشاريع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">أكثر</h4>
+                <ul class="footer-links">
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="faq.html">أسئلة شائعة</a></li>
+                    <li><a href="contact.html">التواصل</a></li>
+                    <li><a href="careers.html">الوظائف</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">تواصل معنا</h4>
+                <p class="footer-contact">
+                    <strong>الهاتف:</strong> <a href="tel:+201125004696">01125004696</a>
+                </p>
+                <p class="footer-contact">
+                    <strong>الموقع:</strong> قرية بني شعلان، مركز منفلوط، محافظة أسيوط، مصر
+                </p>
+                <p class="footer-contact">
+                    <strong>المالك:</strong> Eng. Khaled Ashraf
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Sun For Solar Energy. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/darkmode.js"></script>
+</body>
+</html>

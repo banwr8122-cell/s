@@ -1,0 +1,55 @@
+.aos-init {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.aos-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fade-up.aos-init,
+.fade-right.aos-init,
+.fade-left.aos-init,
+.zoom-in.aos-init {
+    opacity: 0;
+}
+
+.fade-up.aos-animate {
+    transform: translateY(0);
+}
+
+.fade-right.aos-init {
+    transform: translateX(40px);
+}
+
+.fade-right.aos-animate {
+    transform: translateX(0);
+}
+
+.fade-left.aos-init {
+    transform: translateX(-40px);
+}
+
+.fade-left.aos-animate {
+    transform: translateX(0);
+}
+
+.zoom-in.aos-init {
+    transform: scale(0.9);
+}
+
+.zoom-in.aos-animate {
+    transform: scale(1);
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+}

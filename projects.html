@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض المشاريع الناجحة - Smart Sun - شاهد أعمالنا المتميزة">
+    <meta name="keywords" content="المشاريع، معرض الصور، دراسات الحالة، المشاريع المنجزة">
+    <meta property="og:title" content="المشاريع | Smart Sun">
+    
+    <title>المشاريع | Smart Sun - حلول الطاقة الشمسية</title>
+    
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <span class="logo-text">Smart Sun</span>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">عن الشركة</a>
+                <a href="services.html" class="nav-link">الخدمات</a>
+                <a href="projects.html" class="nav-link active">المشاريع</a>
+                <a href="calculator.html" class="nav-link">حاسبة الطاقة</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="faq.html" class="nav-link">أسئلة شائعة</a>
+                <a href="contact.html" class="nav-link">التواصل</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="تبديل المظهر">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-title">المشاريع المنجزة</h1>
+        <p class="page-breadcrumb"><a href="index.html">الرئيسية</a> / المشاريع</p>
+    </section>
+
+    <!-- Project Stats -->
+    <section class="projects-intro">
+        <div class="section-header">
+            <h2 class="section-title">أعمالنا المتميزة</h2>
+            <p class="section-subtitle">أكثر من 150 محطة طاقة شمسية زراعية ناجحة</p>
+        </div>
+
+        <div class="projects-stats">
+            <div class="stat-card" data-aos="zoom-in">
+                <div class="stat-value">150+</div>
+                <div class="stat-name">مشروع منجز</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-value">1200+</div>
+                <div class="stat-name">عميل راضٍ</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-value">30+ MW</div>
+                <div class="stat-name">طاقة مثبتة</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-value">99%</div>
+                <div class="stat-name">معدل الرضا</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Filter -->
+    <section class="projects-section">
+        <div class="projects-header">
+            <h2 class="projects-title">معرض المشاريع</h2>
+            <div class="projects-filter" id="projectFilter">
+                <button class="filter-btn active" data-filter="all">جميع المشاريع</button>
+                <button class="filter-btn" data-filter="agricultural">محطات زراعية</button>
+                <button class="filter-btn" data-filter="irrigation">أنظمة ري</button>
+                <button class="filter-btn" data-filter="farm">مزارع</button>
+                <button class="filter-btn" data-filter="solar">محطات شمسية</button>
+            </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+            <!-- Project Cards -->
+            <div class="project-card-full" data-category="agricultural" data-aos="fade-up">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏡</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">منزل سكني - 5 كيلو وات</h3>
+                    <p class="project-location">المنيا، مصر</p>
+                    <p class="project-description">نظام شمسي متكامل لمنزل عائلي، يوفر 95% من احتياجات المنزل الكهربائية السنوية.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">5 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 15 كيلو وات</span>
+                        <span class="spec-badge">غرض: دعم الزراعة المنزلية</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="irrigation" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🌾</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">مشروع زراعي - 20 كيلو وات + مضخة</h3>
+                    <p class="project-location">أسيوط، مصر</p>
+                    <p class="project-description">نظام شمسي مع مضخة مياه ذكية توفر 100% من احتياجات الري الزراعي، مع توفير سنوي 35,000 جنيه.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">20 كيلو وات</span>
+                        <span class="spec-badge">مضخة 10 حصان</span>
+                        <span class="spec-badge">غرض: ري زراعي</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="solar" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏭</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">مصنع - 50 كيلو وات</h3>
+                    <p class="project-location">الجيزة، مصر</p>
+                    <p class="project-description">نظام شمسي ضخم لمصنع الإنتاج، يوفر 60% من الكهرباء المستهلكة، مع توفير سنوي 150,000 جنيه.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">50 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 80 كيلو وات</span>
+                        <span class="spec-badge">غرض: محطة شمسية صناعية</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="solar" data-aos="fade-up" data-aos-delay="300">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏪</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">متجر تجاري - 10 كيلو وات</h3>
+                    <p class="project-location">القاهرة، مصر</p>
+                    <p class="project-description">نظام شمسي لمركز تسوق، يوفر 80% من الكهرباء الليلية من خلال البطاريات، مع توفير 45,000 جنيه سنوياً.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">10 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 30 كيلو وات</span>
+                        <span class="spec-badge">غرض: محطة شمسية تجارية</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="farm" data-aos="fade-up" data-aos-delay="400">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏢</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">مبنى إداري - 15 كيلو وات</h3>
+                    <p class="project-location">بني سويف، مصر</p>
+                    <p class="project-description">نظام شمسي لمجمع إداري، يوفر 85% من احتياجات الإضاءة والمكيفات، توفير 52,500 جنيه سنوياً.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">15 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 50 كيلو وات</span>
+                        <span class="spec-badge">غرض: دعم إدارة مزرعة</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="irrigation" data-aos="fade-up" data-aos-delay="500">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">💧</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">مشروع مضخات متعددة - 12 كيلو وات</h3>
+                    <p class="project-location">الفيوم، مصر</p>
+                    <p class="project-description">ثلاث مضخات شمسية لري أراضٍ زراعية واسعة، توفير 100% من تكاليف الكهرباء الزراعية (8000 جنيه شهري).</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">12 كيلو وات</span>
+                        <span class="spec-badge">3 مضخات</span>
+                        <span class="spec-badge">غرض: ري متعدد</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="solar" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">⚡</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">فندق سياحي - 35 كيلو وات</h3>
+                    <p class="project-location">الأقصر، مصر</p>
+                    <p class="project-description">نظام شمسي متقدم لفندق سياحي، يوفر 70% من احتياجات الفندق السنوية، توفير 125,000 جنيه سنوياً.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">35 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 100 كيلو وات</span>
+                        <span class="spec-badge">غرض: محطة شمسية ضوء الليلكية</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="solar" data-aos="fade-up" data-aos-delay="700">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏗️</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">مصنع نسيج - 75 كيلو وات</h3>
+                    <p class="project-location">الإسكندرية، مصر</p>
+                    <p class="project-description">نظام شمسي ضخم لمصنع نسيج، يوفر 50% من الكهرباء المستهلكة يومياً، توفير 250,000 جنيه سنوياً.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">75 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 120 كيلو وات</span>
+                        <span class="spec-badge">غرض: محطة شمسية كبيرة</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card-full" data-category="farm" data-aos="fade-up" data-aos-delay="800">
+                <div class="project-img-container">
+                    <div class="project-img-placeholder">🏠</div>
+                    <div class="project-overlay">
+                        <button class="project-btn">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="project-card-content">
+                    <h3 class="project-card-title">عمارة سكنية - 30 كيلو وات</h3>
+                    <p class="project-location">الزقازيق، مصر</p>
+                    <p class="project-description">نظام شمسي مشترك لعمارة سكنية تضم 8 شقق، توفير 18,000 جنيه شهرياً للمبنى.</p>
+                    <div class="project-specs">
+                        <span class="spec-badge">30 كيلو وات</span>
+                        <span class="spec-badge">بطاريات 60 كيلو وات</span>
+                        <span class="spec-badge">غرض: دعم مشروع زراعي سكني</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="success-stories">
+        <div class="section-header">
+            <h2 class="section-title">قصص النجاح</h2>
+            <p class="section-subtitle">شهادات من عملائنا</p>
+        </div>
+
+        <div class="stories-grid">
+            <div class="story-card" data-aos="fade-up">
+                <div class="story-quote">""</div>
+                <p class="story-text">كان تركيب النظام سهلاً وسريعاً. الآن أوفر 3000 جنيه كل شهر!</p>
+                <div class="story-author">
+                    <div class="author-avatar">👨</div>
+                    <div>
+                        <div class="author-name">محمود علي</div>
+                        <div class="author-job">مالك منزل</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="story-quote">""</div>
+                <p class="story-text">أفضل استثمار قمت به. العائد أكثر من توقعاتي بكثير.</p>
+                <div class="story-author">
+                    <div class="author-avatar">👩</div>
+                    <div>
+                        <div class="author-name">فاطمة أحمد</div>
+                        <div class="author-job">صاحبة مزرعة</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="story-quote">""</div>
+                <p class="story-text">الفريق محترف جداً والدعم الفني ممتاز 24/7.</p>
+                <div class="story-author">
+                    <div class="author-avatar">👨</div>
+                    <div>
+                        <div class="author-name">عماد صلاح</div>
+                        <div class="author-job">مدير مصنع</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">هل تريد مشروعك الخاص؟</h2>
+            <p class="cta-subtitle">اختر من آلاف العملاء الراضين وابدأ رحلتك نحو التوفير</p>
+            <div class="cta-buttons">
+                <a href="calculator.html" class="btn btn-primary btn-lg">احسب التوفير</a>
+                <a href="contact.html" class="btn btn-secondary btn-lg">اطلب عرض</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Smart Sun</h3>
+                <p class="footer-description">حلول الطاقة الشمسية الذكية لمستقبل مستدام. بقيادة المهندس خالد أشرف.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1L9TAXsd9k/" target="_blank" class="social-link" title="Facebook">f</a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="social-link" title="WhatsApp">W</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="projects.html">المشاريع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">أكثر</h4>
+                <ul class="footer-links">
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="faq.html">أسئلة شائعة</a></li>
+                    <li><a href="contact.html">التواصل</a></li>
+                    <li><a href="careers.html">الوظائف</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">تواصل معنا</h4>
+                <p class="footer-contact">
+                    <strong>الهاتف:</strong> <a href="tel:+201125004696">01125004696</a>
+                </p>
+                <p class="footer-contact">
+                    <strong>الموقع:</strong> قرية بني شعلان، مركز منفلوط، محافظة أسيوط، مصر
+                </p>
+                <p class="footer-contact">
+                    <strong>المالك:</strong> Eng. Khaled Ashraf
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Sun For Solar Energy. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/darkmode.js"></script>
+</body>
+</html>

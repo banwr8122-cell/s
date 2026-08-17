@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة Smart Sun - مقالات ومعلومات عن الطاقة الشمسية والطاقة المتجددة">
+    <meta name="keywords" content="مدونة، طاقة شمسية، معلومات، نصائح، دليل">
+    <meta property="og:title" content="مدونة Smart Sun">
+    
+    <title>المدونة | Smart Sun - حلول الطاقة الشمسية</title>
+    
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <span class="logo-text">Smart Sun</span>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="about.html" class="nav-link">عن الشركة</a>
+                <a href="services.html" class="nav-link">الخدمات</a>
+                <a href="projects.html" class="nav-link">المشاريع</a>
+                <a href="calculator.html" class="nav-link">حاسبة الطاقة</a>
+                <a href="blog.html" class="nav-link active">المدونة</a>
+                <a href="faq.html" class="nav-link">أسئلة شائعة</a>
+                <a href="contact.html" class="nav-link">التواصل</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="تبديل المظهر">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-title">المدونة</h1>
+        <p class="page-breadcrumb"><a href="index.html">الرئيسية</a> / المدونة</p>
+    </section>
+
+    <!-- Blog Search and Filter -->
+    <section class="blog-section">
+        <div class="blog-header">
+            <h2 class="section-title">مقالات وأخبار الطاقة الشمسية</h2>
+            
+            <div class="blog-controls">
+                <div class="search-box">
+                    <input type="text" id="blogSearch" class="search-input" placeholder="ابحث عن مقالة...">
+                </div>
+                
+                <div class="blog-filter">
+                    <button class="filter-btn active" data-category="all">جميع</button>
+                    <button class="filter-btn" data-category="tips">نصائح زراعية</button>
+                    <button class="filter-btn" data-category="technology">تقنية شمسية</button>
+                    <button class="filter-btn" data-category="sustainability">طاقة نظيفة</button>
+                    <button class="filter-btn" data-category="news">الطاقة الزراعية</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Blog Grid -->
+        <div class="blog-grid" id="blogGrid">
+            <!-- Blog Post 1 -->
+            <article class="blog-card" data-category="technology" data-aos="fade-up">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">☀️</div>
+                    <span class="blog-date">15 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">تقنية</span>
+                    <h3 class="blog-title">كيف تعمل الألواح الشمسية الحديثة؟</h3>
+                    <p class="blog-excerpt">شرح مفصل لآلية عمل الألواح الشمسية الحديثة وكيفية تحويل أشعة الشمس إلى كهرباء...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">5 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="blog-card" data-category="tips" data-aos="fade-up" data-aos-delay="100">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">💡</div>
+                    <span class="blog-date">12 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">نصائح</span>
+                    <h3 class="blog-title">7 نصائح لزيادة كفاءة نظامك الشمسي</h3>
+                    <p class="blog-excerpt">اكتشف أفضل الطرق للحفاظ على كفاءة نظامك الشمسي وزيادة إنتاجيته...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">7 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 3 -->
+            <article class="blog-card" data-category="sustainability" data-aos="fade-up" data-aos-delay="200">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">🌍</div>
+                    <span class="blog-date">10 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">استدامة</span>
+                    <h3 class="blog-title">الطاقة الشمسية وحماية البيئة</h3>
+                    <p class="blog-excerpt">كيف تساهم الطاقة الشمسية في حماية البيئة وتقليل الانبعاثات الكربونية...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">6 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 4 -->
+            <article class="blog-card" data-category="news" data-aos="fade-up" data-aos-delay="300">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">📰</div>
+                    <span class="blog-date">8 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">أخبار</span>
+                    <h3 class="blog-title">مصر تستهدف 42% طاقة متجددة بحلول 2030</h3>
+                    <p class="blog-excerpt">أخبار عن خطط مصر المستقبلية للطاقة المتجددة والاستثمارات الجديدة...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">4 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 5 -->
+            <article class="blog-card" data-category="technology" data-aos="fade-up" data-aos-delay="400">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">🔋</div>
+                    <span class="blog-date">5 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">تقنية</span>
+                    <h3 class="blog-title">بطاريات الليثيوم أيون: الحاضر والمستقبل</h3>
+                    <p class="blog-excerpt">تطور تكنولوجيا بطاريات الليثيوم وأهميتها في أنظمة الطاقة الشمسية...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">8 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 6 -->
+            <article class="blog-card" data-category="tips" data-aos="fade-up" data-aos-delay="500">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">🛠️</div>
+                    <span class="blog-date">2 يناير 2026</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">نصائح</span>
+                    <h3 class="blog-title">دليل صيانة الألواح الشمسية</h3>
+                    <p class="blog-excerpt">إرشادات كاملة للعناية بألواحك الشمسية والحفاظ على أدائها الأمثل...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">6 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 7 -->
+            <article class="blog-card" data-category="sustainability" data-aos="fade-up" data-aos-delay="600">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">♻️</div>
+                    <span class="blog-date">28 ديسمبر 2025</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">استدامة</span>
+                    <h3 class="blog-title">إعادة تدوير الألواح الشمسية</h3>
+                    <p class="blog-excerpt">كل ما تحتاج معرفته عن إعادة تدوير الألواح الشمسية القديمة...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">5 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 8 (Educational) -->
+            <article class="blog-card" data-category="tips" data-aos="fade-up" data-aos-delay="700">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">💧</div>
+                    <span class="blog-date">25 ديسمبر 2025</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">نصائح زراعية</span>
+                    <h3 class="blog-title">كيفية اختيار مضخة شمسية مناسبة لمزرعتك</h3>
+                    <p class="blog-excerpt">دليل عملي لاختيار المضخة الشمسيّة: السعة المطلوبة، الارتفاع الديناميكي، وكفاءة النظام لتوفير مياه الري بأقل تكلفة.</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">4 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 9 -->
+            <article class="blog-card" data-category="technology" data-aos="fade-up" data-aos-delay="800">
+                <div class="blog-image">
+                    <div class="blog-image-placeholder">⚡</div>
+                    <span class="blog-date">20 ديسمبر 2025</span>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">تقنية</span>
+                    <h3 class="blog-title">أنظمة المراقبة الذكية للطاقة الشمسية</h3>
+                    <p class="blog-excerpt">تعرف على أحدث تقنيات المراقبة والتحكم الذكي بأنظمة الطاقة الشمسية...</p>
+                    <div class="blog-meta">
+                        <span class="blog-readtime">7 دقائق</span>
+                    </div>
+                    <a href="#" class="blog-read-more">اقرأ المزيد →</a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button class="pagination-btn" id="prevPage">السابق</button>
+            <div class="pagination-numbers" id="pageNumbers"></div>
+            <button class="pagination-btn" id="nextPage">التالي</button>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2 class="newsletter-title">اشترك في نشرتنا البريدية</h2>
+            <p class="newsletter-subtitle">احصل على أحدث المقالات والنصائح مباشرة إلى بريدك الإلكتروني</p>
+            
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" class="newsletter-input" placeholder="البريد الإلكتروني" required>
+                <button type="submit" class="btn btn-primary">اشترك</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">لديك سؤال؟</h2>
+            <p class="cta-subtitle">تواصل معنا وسنجيب على جميع استفساراتك</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary btn-lg">اتصل بنا</a>
+                <a href="faq.html" class="btn btn-secondary btn-lg">أسئلة شائعة</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Smart Sun</h3>
+                <p class="footer-description">حلول الطاقة الشمسية الذكية لمستقبل مستدام. بقيادة المهندس خالد أشرف.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1L9TAXsd9k/" target="_blank" class="social-link" title="Facebook">f</a>
+                    <a href="https://wa.me/201125004696" target="_blank" class="social-link" title="WhatsApp">W</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="projects.html">المشاريع</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">أكثر</h4>
+                <ul class="footer-links">
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="faq.html">أسئلة شائعة</a></li>
+                    <li><a href="contact.html">التواصل</a></li>
+                    <li><a href="careers.html">الوظائف</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">تواصل معنا</h4>
+                <p class="footer-contact">
+                    <strong>الهاتف:</strong> <a href="tel:+201125004696">01125004696</a>
+                </p>
+                <p class="footer-contact">
+                    <strong>الموقع:</strong> قرية بني شعلان، مركز منفلوط، محافظة أسيوط، مصر
+                </p>
+                <p class="footer-contact">
+                    <strong>المالك:</strong> Eng. Khaled Ashraf
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Sun For Solar Energy. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/darkmode.js"></script>
+    <script>
+        // Blog filtering and search
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', filterBlog);
+        });
+        
+        document.getElementById('blogSearch').addEventListener('input', filterBlog);
+
+        function filterBlog() {
+            const category = document.querySelector('.filter-btn.active').dataset.category;
+            const search = document.getElementById('blogSearch').value.toLowerCase();
+            const articles = document.querySelectorAll('.blog-card');
+            
+            articles.forEach(article => {
+                const articleCategory = article.dataset.category;
+                const articleText = article.textContent.toLowerCase();
+                
+                const categoryMatch = category === 'all' || articleCategory === category;
+                const searchMatch = articleText.includes(search);
+                
+                article.style.display = categoryMatch && searchMatch ? '' : 'none';
+            });
+        }
+
+        // Update active filter button
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

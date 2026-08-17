@@ -1,0 +1,237 @@
+@media (max-width: 1200px) {
+    .nav-container {
+        padding: 0 1.5rem;
+    }
+
+    .hero {
+        padding: 100px 1.5rem 2rem;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.15rem;
+    }
+
+    .services-grid,
+    .features-grid,
+    .projects-grid,
+    .team-grid,
+    .vision-mission-grid,
+    .stats-grid,
+    .benefits-grid,
+    .info-grid,
+    .faq-grid,
+    .actions-grid,
+    .projects-stats {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+}
+
+@media (max-width: 992px) {
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        max-width: 320px;
+        background: var(--color-white);
+        border-left: 1px solid var(--color-border);
+        border-bottom: 1px solid var(--color-border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+        display: none;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 0.75rem 0;
+    }
+
+    .nav-actions {
+        gap: 0.75rem;
+    }
+
+    .hero-title {
+        font-size: 2.6rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.05rem;
+    }
+
+    .hero-stats {
+        padding: 1.5rem;
+    }
+
+    .service-card,
+    .feature-item,
+    .project-card,
+    .service-detail-card,
+    .job-card,
+    .faq-category,
+    .benefit-card,
+    .info-card,
+    .action-card,
+    .testimonial-slide,
+    .calculator-form,
+    .calculator-results {
+        padding: 1.5rem;
+    }
+
+    .page-header {
+        padding: 5rem 1.5rem 3rem;
+    }
+
+    section {
+        padding: 3rem 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+
+    .logo {
+        font-size: 1.25rem;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .hero {
+        padding: 90px 1.2rem 2rem;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-stats,
+    .projects-grid,
+    .services-grid,
+    .features-grid,
+    .team-grid,
+    .vision-mission-grid,
+    .stats-grid,
+    .benefits-grid,
+    .info-grid,
+    .faq-grid,
+    .actions-grid,
+    .pricing-table-container,
+    .blog-grid,
+    .newsletter-section,
+    .contact-container,
+    .jobs-grid,
+    .process-steps {
+        grid-template-columns: 1fr !important;
+    }
+
+    .project-card-full,
+    .job-card,
+    .service-detail-card,
+    .action-card,
+    .benefit-card,
+    .faq-item,
+    .testimonial-slide {
+        width: 100%;
+    }
+
+    .section-header {
+        margin-bottom: 2rem;
+    }
+
+    .page-header {
+        text-align: center;
+    }
+
+    .page-breadcrumb {
+        margin-top: 1rem;
+    }
+
+    .calculator-card,
+    .projects-showcase,
+    .testimonials-slider,
+    .footer-content {
+        padding: 1.5rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        padding-top: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .btn,
+    .btn-large,
+    .btn-sm,
+    .btn-lg {
+        width: 100%;
+    }
+
+    .nav-menu {
+        max-width: 100%;
+        right: 0;
+        left: 0;
+    }
+
+    .hero {
+        padding: 80px 1rem 1.5rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .page-header {
+        padding: 4rem 1rem 2rem;
+    }
+
+    .project-card-full,
+    .blog-card,
+    .project-card,
+    .service-card,
+    .feature-item,
+    .job-card,
+    .action-card,
+    .info-card,
+    .benefit-card,
+    .faq-category,
+    .testimonial-slide {
+        border-radius: var(--radius-xl);
+    }
+
+    .custom-cursor,
+    .custom-cursor-trail {
+        display: none;
+    }
+}
